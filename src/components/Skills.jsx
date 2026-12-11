@@ -11,7 +11,7 @@ export default function Skills() {
             <span className="skills__label" role="rowheader">{group.label}</span>
             <span className="skills__tags" role="cell">
               {group.skills.map((skill) => (
-                <span className={`tag tag--${group.color}`} key={skill}>
+                <span className="tag" key={skill}>
                   {skill}
                 </span>
               ))}
@@ -19,6 +19,12 @@ export default function Skills() {
           </div>
         ))}
       </div>
+      <figure className="skills-art" aria-hidden="true">
+        <picture>
+          <source srcSet="/wind-rises-still.png" media="(prefers-reduced-motion: reduce)" />
+          <img src="/wind-rises.gif" alt="" width="540" height="293" loading="lazy" />
+        </picture>
+      </figure>
     </div>
   )
 }

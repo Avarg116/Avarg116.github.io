@@ -8,12 +8,10 @@ const LINKS = [
   { id: 'projects', label: 'Projects' },
 ]
 
-// Notion-style top bar.
 export default function Header({ active, theme, setTheme }) {
   const isLight = theme === 'light'
   const [scrolled, setScrolled] = useState(false)
 
-  // Divider under bar fades
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8)
     onScroll()
@@ -42,17 +40,15 @@ export default function Header({ active, theme, setTheme }) {
               </a>
             ))}
           </span>
-          {PROFILE.resume && (
-            <a className="topbar__resume" href={PROFILE.resume} target="_blank" rel="noreferrer">
-              resume.pdf
-            </a>
-          )}
+          <a className="topbar__resume" href={PROFILE.resume} target="_blank" rel="noreferrer">
+            Resume
+          </a>
           <button
             className="topbar__icon"
             onClick={() => setTheme(isLight ? 'dark' : 'light')}
             aria-label={isLight ? 'Switch to dark mode' : 'Switch to light mode'}
           >
-            {isLight ? <Moon size={16} strokeWidth={1.8} /> : <Sun size={16} strokeWidth={1.8} />}
+            {isLight ? <Moon size={16} strokeWidth={2} /> : <Sun size={16} strokeWidth={2} />}
           </button>
         </nav>
       </div>

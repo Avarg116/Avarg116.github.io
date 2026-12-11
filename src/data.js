@@ -1,23 +1,20 @@
-// edit file.
-
 export const PROFILE = {
   name: 'Alejandro Vargas',
-  role: 'Full-Stack Developer',
-  tagline: 'Passionate about building production-ready software and making real-world data useful.',
-  city: 'Riverside, CA',
-  openToWork: true,
+  role: 'Software Developer',
+  tagline: 'Building and deploying backend services, data pipelines, and AI apps to the cloud.',
+  city: 'Los Angeles, CA',
   photo: '/profile.jpg',
   cover: '/cover.jpg',
   email: 'avargasdev@gmail.com',
   github: 'https://github.com/Avarg116',
-  linkedin: 'https://www.linkedin.com/in/alejandro-vargas-802a281b8',
-  resume: '/resume.pdf',
+  linkedin: 'https://www.linkedin.com/in/alejandro-vargas-dev',
+  resume: '/Alejandro_Vargas_Resume.pdf',
 }
 
 export const BIO = [
-  "Hi 👋, my name is Alejandro. I'm a full-stack developer with a B.S. in Computer Science from the University of California, Riverside, seeking opportunities to build reliable software that solves real-world problems.",
-  "I work across the full stack, with a focus on backend development. I enjoy taking projects from prototype to production by building well-tested services, containerizing applications, and deploying them to the cloud. I'm also interested in bringing AI into production software, from serving machine learning models through APIs to building LLM-powered agents and tools.",
-  "I'm also a native Spanish speaker, always happy to work across languages.",
+  "Hi, I’m Alejandro, a software developer based in Los Angeles with a B.S. in Computer Science from the University of California, Riverside.",
+  "I focus on backend development, data, and the cloud. I enjoy building well-tested backend services and end-to-end data pipelines, containerizing them with Docker, and deploying them to AWS. I’m also interested in bringing AI into production software, from serving machine learning models through APIs to building RAG systems and AI agents.",
+  "I’m also a native Spanish speaker, always happy to work across languages.",
 ]
 
 export const EDUCATION = {
@@ -27,45 +24,47 @@ export const EDUCATION = {
 }
 
 export const SKILL_GROUPS = [
-  { label: 'Languages', color: 'blue', skills: ['Python', 'C++', 'JavaScript', 'HTML/CSS', 'SQL'] },
-  { label: 'Frameworks & APIs', color: 'green', skills: ['React', 'Node.js', 'Express.js', 'RESTful APIs', 'FastAPI'] },
-  { label: 'Databases', color: 'yellow', skills: ['PostgreSQL', 'MongoDB'] },
-  { label: 'Data & ML', color: 'orange', skills: ['NumPy', 'Pandas', 'Matplotlib', 'scikit-learn'] },
-  { label: 'AI & LLMs', color: 'purple', skills: ['RAG', 'AI Agents', 'LangChain', 'Claude API', 'OpenAI API'] },
-  { label: 'Cloud & DevOps', color: 'pink', skills: ['Docker', 'CI/CD (GitHub Actions)', 'AWS (EC2, RDS, S3, etc.)', 'Firebase'] },
-  { label: 'Developer Tools', color: 'gray', skills: ['Git & GitHub', 'Linux', 'Bash', 'pytest'] },
+  { label: 'Languages', skills: ['Python', 'SQL', 'JavaScript', 'C++', 'HTML/CSS'] },
+  { label: 'Frameworks & APIs', skills: ['FastAPI', 'RESTful APIs', 'React', 'Node.js', 'Express.js'] },
+  { label: 'Databases', skills: ['PostgreSQL (pgvector)', 'Redis', 'MongoDB'] },
+  { label: 'Data & ML', skills: ['Airflow', 'dbt', 'pandas', 'NumPy', 'scikit-learn'] },
+  { label: 'AI & LLMs', skills: ['RAG', 'AI Agents', 'Claude API', 'OpenAI API'] },
+  { label: 'Cloud & DevOps', skills: ['AWS (EC2, ECR, S3, IAM)', 'Docker', 'CI/CD (GitHub Actions)'] },
+  { label: 'Developer Tools', skills: ['Git & GitHub', 'Linux', 'Bash', 'pytest'] },
 ]
 
 export const PROJECTS = [
   {
-    title: 'Fraud Detection API',
-    description:
-      'A fraud-scoring service: FastAPI validates each transaction, a versioned scikit-learn model scores it, and every decision is logged to PostgreSQL with its model version and threshold for auditability. Trained on 284K card transactions with a leakage-safe time split, and verified by replaying 42K transactions through the deployed API to match offline results exactly.',
-    stack: ['Python', 'FastAPI', 'PostgreSQL', 'scikit-learn', 'Docker', 'AWS', 'GitHub Actions'],
-    status: 'Completed',
-    repo: 'https://github.com/Avarg116/fraud-detection-api',
-    live: '',
-    image: '',
-    featured: true,
+    title: 'NYC Congestion Pricing Data Pipeline',
+    description: 'An Airflow ELT pipeline that loads 90.5M NYC Uber trips into S3 and a PostgreSQL warehouse, then models them with dbt to see what changed after NYC congestion pricing started.',
+    stack: ['Airflow', 'dbt', 'PostgreSQL', 'AWS (S3)'],
+    repo: 'https://github.com/Avarg116/nyc-congestion-pricing-data-pipeline',
+    image: '/nyc-airflow-graph-light.png',
+    imageDark: '/nyc-airflow-graph-dark.png',
+    imageAlt: 'Airflow graph of the rideledger_monthly DAG: check file, download Parquet, upload to S3, load to Postgres, dbt',
   },
   {
     title: 'RAG Study Tool',
-    description:
-      'A PDF study assistant deployed on AWS: users upload notes or textbooks and get answers grounded only in their documents, cited to the exact page. A Claude Haiku agent searches PostgreSQL with pgvector and rewrites weak queries before Claude Sonnet writes the answer, raising top-1 retrieval accuracy from 62.5% to 95% over plain vector search on a 40-question benchmark.',
-    stack: ['Python', 'FastAPI', 'PostgreSQL', 'Claude API', 'React', 'Docker', 'AWS', 'GitHub Actions'],
-    status: 'Completed',
+    description: 'A RAG from scratch study tool where you upload PDFs and ask questions about them. Answers only come from your documents and cite the page they came from.',
+    stack: ['FastAPI', 'pgvector', 'Claude API', 'AWS (EC2)'],
     repo: 'https://github.com/Avarg116/rag-study-tool',
-    live: '',
-    image: '',
+    image: '/rag-study-tool-light.png',
+    imageDark: '/rag-study-tool-dark.png',
+    imageAlt: 'RAG Study Tool answering a question about photosynthesis, with sources cited by page',
   },
   {
-    title: 'Project Three',
-    description:
-      'A REST API serving [what it does], containerized with Docker and deployed via GitHub Actions.',
-    stack: ['FastAPI', 'Docker', 'GitHub Actions'],
-    status: 'In progress',
-    repo: 'https://github.com/yourusername/project-three',
-    live: '',
-    image: '',
+    title: 'Fraud Detection API',
+    description: 'A FastAPI service that scores credit card transactions and flags likely fraud.',
+    stack: ['FastAPI', 'scikit-learn', 'AWS (EC2, ECR, S3)'],
+    repo: 'https://github.com/Avarg116/fraud-detection-api',
+    image: '/fraud-detection-api-diagram-light.png',
+    imageDark: '/fraud-detection-api-diagram-dark.png',
+    imageAlt: 'Diagram: a client posts to FastAPI, which validates with a Pydantic schema, scores with a logistic regression model, saves the decision to PostgreSQL, and returns APPROVE or FLAG',
+  },
+  {
+    title: 'UCLA Bus Reliability Tracker',
+    description: 'A Python service that collects live bus data near UCLA to measure how late buses run and how accurate arrival predictions are.',
+    stack: ['FastAPI', 'PostgreSQL', 'AWS (EC2)'],
+    repo: 'https://github.com/Avarg116/UCLA-Bus-Reliability-Tracker',
   },
 ]

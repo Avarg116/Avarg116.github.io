@@ -21,7 +21,7 @@ function App() {
     localStorage.setItem('theme', theme)
   }, [theme])
 
-  // fade smoothly
+  // fade between light and dark
   const toggleTheme = (next) => {
     const apply = () => flushSync(() => setTheme(next))
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -29,7 +29,7 @@ function App() {
     document.startViewTransition(apply)
   }
 
-  // Scroll reveal
+  // fade sections in on scroll
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -49,8 +49,7 @@ function App() {
     return () => observer.disconnect()
   }, [])
 
-
-  // Current section
+  // highlight the current section in the menu
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
