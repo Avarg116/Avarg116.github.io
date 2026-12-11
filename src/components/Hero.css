@@ -18,7 +18,7 @@
   width: var(--photo-size);
   margin-top: calc(var(--photo-size) / -2);
   margin-bottom: 20px;
-  border-radius: 12px;
+  border-radius: 8px;
   box-shadow:
     0 0 0 4px var(--bg),
     0 4px 14px rgba(15, 15, 15, 0.1);
