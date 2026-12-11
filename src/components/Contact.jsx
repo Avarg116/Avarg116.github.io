@@ -6,8 +6,8 @@ export default function Contact() {
     <>
       <figure className="footer-art reveal" aria-hidden="true">
         <picture>
-          <source srcSet="/laputa-robot-still.png" media="(prefers-reduced-motion: reduce)" />
-          <img src="/laputa-robot.gif" alt="" width="540" height="216" loading="lazy" />
+          <source srcSet="/laputa-robot-still.webp" media="(prefers-reduced-motion: reduce)" />
+          <img src="/laputa-robot.webp" alt="" width="540" height="216" loading="lazy" />
         </picture>
       </figure>
 

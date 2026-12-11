@@ -21,8 +21,8 @@ export default function Skills() {
       </div>
       <figure className="skills-art" aria-hidden="true">
         <picture>
-          <source srcSet="/wind-rises-still.png" media="(prefers-reduced-motion: reduce)" />
-          <img src="/wind-rises.gif" alt="" width="540" height="293" loading="lazy" />
+          <source srcSet="/wind-rises-still.webp" media="(prefers-reduced-motion: reduce)" />
+          <img src="/wind-rises.webp" alt="" width="540" height="293" loading="lazy" />
         </picture>
       </figure>
     </div>

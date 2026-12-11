@@ -23,7 +23,12 @@ export default function Hero() {
   return (
     <section id="top" className="hero">
       <div className="hero__cover" aria-hidden="true">
-        <img src={PROFILE.cover} alt="" />
+        <img
+          src={PROFILE.cover}
+          srcSet={`${PROFILE.coverSmall} 1200w, ${PROFILE.cover} 2000w`}
+          sizes="100vw"
+          alt=""
+        />
       </div>
 
       <div className="page">

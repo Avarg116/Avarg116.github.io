@@ -32,6 +32,10 @@
       href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;500;600;700&display=swap"
     />
 
+    <!-- load the top images first -->
+    <link rel="preload" as="image" href="/cover.jpg" imagesrcset="/cover-small.jpg 1200w, /cover.jpg 2000w" imagesizes="100vw" />
+    <link rel="preload" as="image" href="/profile.jpg" />
+
     <!-- link preview -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Alejandro Vargas" />
